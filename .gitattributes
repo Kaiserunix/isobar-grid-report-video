@@ -1,0 +1,12 @@
+* text eol=lf
+*.png binary -eol
+*.mp4 binary -eol
+*.jpg binary -eol
+*.jpeg binary -eol
+*.webp binary -eol
+*.gif binary -eol
+*.webm binary -eol
+*.mp3 binary -eol
+*.wav binary -eol
+*.woff2 binary -eol
+*.ttf binary -eol

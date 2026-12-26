@@ -1,0 +1,25 @@
+{
+  "brand": "ISOBAR",
+  "frame": [1920,1080],
+  "safeInset": 60,
+  "margin": 88,
+  "colors": {
+    "ink": "#08131D",
+    "panel": "#102331",
+    "rule": "#28414F",
+    "paper": "#F1F8FA",
+    "muted": "#A2BCCA",
+    "mint": "#57F5C1",
+    "sky": "#72C8FF",
+    "iris": "#A99CFF",
+    "coral": "#FF997C"
+  },
+  "type": {
+    "display": "Arial, sans-serif",
+    "numeric": "Consolas, monospace",
+    "sizes": [22,24,26,28,30,32,34,36,38,40,42,44,48,52,54,56,60,64,68,72,76,80,84,88,96,100,108,112,116,120,128,136,146]
+  },
+  "grid": 8,
+  "fps": 60,
+  "cuts": [0,180,360,540,780,900]
+}

@@ -1,0 +1,141 @@
+{
+  "version": "1.2.0",
+  "total": 24,
+  "groups": [
+    {
+      "name": "Visual",
+      "items": [
+        {
+          "id": "V01",
+          "criterion": "画布 1920×1080，900 帧所有文字实测墨迹距边至少 60 px。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V02",
+          "criterion": "5 张截图与实时画布 RGBA 一致，每张亮度大于 100 的像素至少 10000 个。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V03",
+          "criterion": "17×9 分区均值的 144 位水平差异哈希，10 对汉明距离均至少 10。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V04",
+          "criterion": "逐帧核对 fillText，文字包围盒正面积相交 0 次，全片至少 9000 次绘字。排名段每帧实测 6 条独立色带，位置与文字行对齐，色标、条端颜色与区域相符。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V05",
+          "criterion": "按 sRGB 相对亮度计算文字与设计底色对比，32 px 以下至少 4.5∶1，其余至少 3∶1。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V06",
+          "criterion": "每帧标题左起 88 px、字号 84 px，文字均用规范色与字阶且至少 22 px。五图各含至少 500 个墨色、纸白和薄荷色像素。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V07",
+          "criterion": "总览和结论的碳强度蓝线逐季向下，逐点像素中心与绘图坐标相差 ≤ 2 px。F360 有 GWh、gCO₂e/kWh、预测与区间标注及五顶点带。F540 有增减图例、排放单位和双向贡献。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "V08",
+          "criterion": "900 帧按 192×108 采样，平均亮度均在 (20,110) 内，同幕相邻帧亮度均值差小于 12。",
+          "evidence": "visual.json"
+        }
+      ]
+    },
+    {
+      "name": "Functional",
+      "items": [
+        {
+          "id": "F01",
+          "criterion": "本地新上下文从 F000 启动。控制台错误、页面异常、失败请求、外部请求均为 0。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F02",
+          "criterion": "真实点击播放后进入播放态且帧号大于 2。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F03",
+          "criterion": "点击暂停后跨 4 次动画调度帧号与画布 PNG 摘要不变。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F04",
+          "criterion": "真实拖到中点落在 449.5±2 的整数帧，前后单步各移动 1 帧。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F05",
+          "criterion": "5 个章节按钮准确定位。12 次跳帧含小数取整、负值和上界裁剪，末帧停播且可重播。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F06",
+          "criterion": "0.5×、1×、2× 通过 UI 选择，输入 500 ms 调度间隔后分别推进 15、30、60 帧。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F07",
+          "criterion": "双源切换成功，五个幕首帧 PNG 一致。隔离修改 JSON 单条发电量增加 1000 MWh，F179 画面增加 1 GWh 且像素变化。",
+          "evidence": "interaction.json"
+        },
+        {
+          "id": "F08",
+          "criterion": "仅放行本地服务，重跑交互无失败或外部请求。导出模式隐藏控件，导出钩子返回可解码 1920×1080 PNG。",
+          "evidence": "offline.json"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative",
+      "items": [
+        {
+          "id": "Q01",
+          "criterion": "独立解析 CSV/JSON，72 行逐字段相同且季度与区域联合键唯一。",
+          "evidence": "quantitative.json"
+        },
+        {
+          "id": "Q02",
+          "criterion": "逐帧核对总览 KPI、区域标注和末幕同比、占比变化及净排放，实际文字与复算绝对误差 ≤ 0.0001。两幕碳强度历史逐点映射误差 ≤ 0.0001 px，强度递减且 Y 递增。",
+          "evidence": "quantitative.json"
+        },
+        {
+          "id": "Q03",
+          "criterion": "复核每帧排名、季标、条宽与冠军，发电量绝对误差 ≤ 0.0001。同值按 A 至 F 排序。每帧 6 条可见且不交叠，条形中心与对应名次、区域名、数值的行中心一致，ID 与独立复算一致，含 F231、F237、F267。",
+          "evidence": "quantitative.json"
+        },
+        {
+          "id": "Q04",
+          "criterion": "双轴 14 期坐标反算、两期预测文字、区间上下界绝对误差 ≤ 0.0001，上下界包围预测。",
+          "evidence": "quantitative.json"
+        },
+        {
+          "id": "Q05",
+          "criterion": "瀑布两端总量、六项贡献、柱高、累计值与净变化绝对误差 ≤ 0.0001，桥接闭合。",
+          "evidence": "quantitative.json"
+        },
+        {
+          "id": "Q06",
+          "criterion": "逐帧检查 F000 至 F899 的帧号、幕号和局部帧，切点为 0、180、360、540、780，结束边界为 900。",
+          "evidence": "quantitative.json"
+        },
+        {
+          "id": "Q07",
+          "criterion": "两个新浏览器上下文乱序重绘含全部幕首尾的 12 帧，逐 RGBA 比较差异像素为 0。",
+          "evidence": "visual.json"
+        },
+        {
+          "id": "Q08",
+          "criterion": "单流 H.264 MP4，1920×1080、4:2:0、两项帧率 60/1、15 秒、解码 900 帧，时间戳连续且全片无解码错误。18 次视频回读含 F231、F237、F267，平均 RGB 误差 < 6，亮部误差 < 35。",
+          "evidence": "ffprobe.json, video_checks.json"
+        }
+      ]
+    }
+  ]
+}

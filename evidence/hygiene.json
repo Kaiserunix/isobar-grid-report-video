@@ -1,0 +1,66 @@
+{
+  "tracked": 0,
+  "untracked": 78,
+  "texts": 74,
+  "media": {
+    "02_inputs/storyboard_reference.png": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "evidence/keyframes/F000.png": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "evidence/keyframes/F180.png": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "evidence/keyframes/F360.png": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "evidence/keyframes/F540.png": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "evidence/keyframes/F780.png": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "evidence/report.mp4": {
+      "tags": [
+        "major_brand",
+        "minor_version",
+        "compatible_brands",
+        "encoder",
+        "language",
+        "handler_name",
+        "vendor_id"
+      ],
+      "boxes": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ]
+    }
+  },
+  "findings": 0,
+  "distCount": 3,
+  "controls": [
+    "local paths",
+    "account name",
+    "contact and credential patterns",
+    "PNG chunks",
+    "MP4 boxes, streams and tags",
+    "candidate and Git file lists",
+    "LF text",
+    "playback log consistency"
+  ]
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive quarterly microgrid report with a frame-accurate 15 second timeline.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/styles.css">
+  <title>ISOBAR • Grid Quarter Review</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="mast">
+        <svg width="34" height="30" viewBox="0 0 49 29" aria-hidden="true"><path fill="currentColor" d="M0 29 12 0H21L9 29ZM14 29 26 0H35L23 29ZM28 29 40 0H49L37 29Z"/></svg>
+        <h1>Grid Quarter Review</h1>
+        <span class="spec">1080p &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; 15 s</span>
+      </div>
+      <div class="switch" role="group" aria-label="Data source">
+        <span>Data</span>
+        <button data-source="csv" aria-pressed="true">CSV</button>
+        <button data-source="json" aria-pressed="false">JSON</button>
+      </div>
+    </header>
+    <section class="stage-wrap" aria-label="Quarterly report">
+      <canvas id="stage" width="1920" height="1080" role="img"></canvas>
+    </section>
+    <section class="controlbar" aria-label="Video controls">
+      <input id="frame-input" aria-label="Frame number" type="range" min="0" max="899" step="1" value="0">
+      <div class="controls">
+        <button id="play-button" aria-label="Play" aria-pressed="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path class="play" d="M5 2L18 10 5 18Z"/><path class="pause" d="M4 3H8V17H4ZM12 3H16V17H12Z"/>
+          </svg>
+        </button>
+        <button data-step="-1" aria-label="Previous frame" title="Previous frame">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M2 2H4V16H2ZM15 2 5 9 15 16Z"/></svg>
+        </button>
+        <button data-step="1" aria-label="Next frame" title="Next frame">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M14 2H16V16H14ZM3 2 13 9 3 16Z"/></svg>
+        </button>
+        <span id="frame-label"></span>
+        <nav aria-label="Jump to chapter">
+          <button data-cut>Overview</button>
+          <button data-cut>Regions</button>
+          <button data-cut>Outlook</button>
+          <button data-cut>Emissions</button>
+          <button data-cut>Summary</button>
+        </nav>
+        <span id="chapter-label"></span>
+        <select aria-label="Playback speed" id="speed-select">
+          <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option>
+        </select>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

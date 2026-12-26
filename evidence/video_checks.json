@@ -1,0 +1,99 @@
+{
+  "sha256": "16d8ab096ddb6b7999d6b5a3fdaa35012bd2af7ceeee1ad5a41620542d2151da",
+  "ptsChecked": 900,
+  "timeBase": "1/15360",
+  "step": 256,
+  "decodeExit": 0,
+  "samples": [
+    {
+      "frame": 0,
+      "meanRGBError": 2.1686773405306137,
+      "foregroundError": 8.41963386489103
+    },
+    {
+      "frame": 116,
+      "meanRGBError": 2.1712437307051906,
+      "foregroundError": 8.76039289372063
+    },
+    {
+      "frame": 179,
+      "meanRGBError": 2.051611368325551,
+      "foregroundError": 8.222227655927455
+    },
+    {
+      "frame": 180,
+      "meanRGBError": 1.3977462705819208,
+      "foregroundError": 3.5880786355882064
+    },
+    {
+      "frame": 231,
+      "meanRGBError": 1.341914705508494,
+      "foregroundError": 3.233716839226059
+    },
+    {
+      "frame": 237,
+      "meanRGBError": 1.3132058577719095,
+      "foregroundError": 3.1179774546341816
+    },
+    {
+      "frame": 254,
+      "meanRGBError": 1.3171125900254559,
+      "foregroundError": 3.204593588372307
+    },
+    {
+      "frame": 267,
+      "meanRGBError": 1.300517457565196,
+      "foregroundError": 3.128753013368977
+    },
+    {
+      "frame": 359,
+      "meanRGBError": 1.273097029320724,
+      "foregroundError": 2.954386937468745
+    },
+    {
+      "frame": 360,
+      "meanRGBError": 0.9731407535773877,
+      "foregroundError": 6.858047084357568
+    },
+    {
+      "frame": 460,
+      "meanRGBError": 0.9100660686523215,
+      "foregroundError": 6.31091115691539
+    },
+    {
+      "frame": 539,
+      "meanRGBError": 0.8998058127369364,
+      "foregroundError": 6.226720897269775
+    },
+    {
+      "frame": 540,
+      "meanRGBError": 0.8764231288423527,
+      "foregroundError": 3.219985333388634
+    },
+    {
+      "frame": 690,
+      "meanRGBError": 0.8399548289485647,
+      "foregroundError": 3.076596198006785
+    },
+    {
+      "frame": 779,
+      "meanRGBError": 0.8284564686077264,
+      "foregroundError": 3.027733421651517
+    },
+    {
+      "frame": 780,
+      "meanRGBError": 0.9575739454532216,
+      "foregroundError": 5.60795806837671
+    },
+    {
+      "frame": 850,
+      "meanRGBError": 0.906518293446294,
+      "foregroundError": 5.189764790967286
+    },
+    {
+      "frame": 899,
+      "meanRGBError": 0.9066412679833147,
+      "foregroundError": 5.184100748584045
+    }
+  ]
+}

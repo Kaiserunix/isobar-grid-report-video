@@ -1,0 +1,46 @@
+{
+  "frames": [
+    {
+      "frame": 0,
+      "scene": 0,
+      "chapter": "Overview",
+      "file": "keyframes/F000.png",
+      "sha256": "a232a1698aa485943f2fc98dc3010652f496de4384804b13ec0e625bf40078dc"
+    },
+    {
+      "frame": 180,
+      "scene": 1,
+      "chapter": "Regions",
+      "file": "keyframes/F180.png",
+      "sha256": "df4616440692b482db0ad7bc9f640559ee0e32544605f57199de938dc9047dc9"
+    },
+    {
+      "frame": 360,
+      "scene": 2,
+      "chapter": "Outlook",
+      "file": "keyframes/F360.png",
+      "sha256": "789d7b03e01628599901f124ccbcb0479b851f6b5265aaa5c272bf007d8d062a"
+    },
+    {
+      "frame": 540,
+      "scene": 3,
+      "chapter": "Emissions",
+      "file": "keyframes/F540.png",
+      "sha256": "c98651eb9feaf34ca8bdae9cf4db99bd3d1835e5548f815ceb715df7b8040f93"
+    },
+    {
+      "frame": 780,
+      "scene": 4,
+      "chapter": "Summary",
+      "file": "keyframes/F780.png",
+      "sha256": "2a9c2c1425810e99cd66aef0de5eb96498696ecea73c09c8f20aa7b0632589eb"
+    }
+  ],
+  "events": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failed": 0,
+    "external": 0,
+    "requests": 3
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "browser": "159.0.8154.113",
+  "first": {
+    "frame": 0,
+    "playing": false,
+    "speed": 1,
+    "source": "csv"
+  },
+  "moving": {
+    "frame": 4,
+    "playing": true,
+    "speed": 1,
+    "source": "csv"
+  },
+  "paused": {
+    "frame": 25,
+    "playing": false,
+    "speed": 1,
+    "source": "csv"
+  },
+  "frozen": "0e7903532854b5446f09bce65f2149f61cadb6e7060b7a1b1e258242fbb1cee6",
+  "dragged": 449,
+  "jumps": [
+    0,
+    0,
+    179,
+    180,
+    359,
+    360,
+    539,
+    540,
+    779,
+    780,
+    899,
+    899
+  ],
+  "speeds": [
+    [
+      0.5,
+      15
+    ],
+    [
+      1,
+      30
+    ],
+    [
+      2,
+      60
+    ]
+  ],
+  "sourceHashes": [
+    "40a6c7ac6d88e740d3ea6be88897613c1e37152fcab141a07443c093fed2a854",
+    "4dfd77d69ad1a6dc81a14c8f91a02720e54964a34bc0f06f64c113e9e56f7893",
+    "2028ac101e498c859d1a7c3225068ed08b3ece26eda77112a6979c4f8017d790",
+    "d80c9b7e06f765c3117ad790d8834c90efa64ab202a8b6b79a58df60d13f80b5",
+    "da23cb961dc6a510e7da3bce7f62df831490d82b0dbdbefaae5e9a39a84a45f9"
+  ],
+  "export": [
+    1920,
+    1080
+  ],
+  "events": {
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "failed": 0,
+    "external": 0,
+    "requests": 6
+  }
+}

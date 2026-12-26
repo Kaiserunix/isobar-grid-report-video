@@ -1,0 +1,222 @@
+ISOBAR | npm run verify:all | 2026-12-26T12:35:07.420+08:00
+
+2026-12-26T12:35:07.523+08:00  node scripts/preflight.mjs
+npm --version exit 0 11.20.0
+python -I -B -S --version exit 0 Python 3.12.14
+ffmpeg -version exit 0 ffmpeg version 4.4.git Copyright (c) 2000-2021 the FFmpeg developers
+ffprobe -version exit 0 ffprobe version 4.4.git Copyright (c) 2007-2021 the FFmpeg developers
+ffmpeg -hide_banner -h encoder=libx264 exit 0 Encoder libx264 [libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10]:
+{"system":"win32 x64 10.0.26300","node":"v26.13.0","npm":"11.20.0","python":"Python 3.12.14","ffmpeg":"ffmpeg version 4.4.git Copyright (c) 2000-2021 the FFmpeg developers","ffprobe":"ffprobe version 4.4.git Copyright (c) 2007-2021 the FFmpeg developers","libx264":"Encoder libx264 [libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10]:","playwright-core":"1.66.1","pngjs":"5.0.0","vite":"7.3.8","chromium":"159.0.8154.113","fonts":["Arial","Consolas"]}
+exit 0  2026-12-26T12:35:10.219+08:00
+
+2026-12-26T12:35:10.219+08:00  npm run build
+> isobar-grid-quarterly@1.0.0 build
+> vite build 03_reference_solution --configLoader native
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  2.90 kB │ gzip:  1.12 kB
+dist/assets/index-CoBRdecJ.css   2.83 kB │ gzip:  1.12 kB
+dist/assets/index-Bi1UKjPG.js   29.15 kB │ gzip: 10.19 kB
+✓ built in 126ms
+exit 0  2026-12-26T12:35:10.884+08:00
+
+2026-12-26T12:35:10.884+08:00  node scripts/create_storyboard.mjs
+02_inputs/storyboard_reference.png 2400x1260 ee63d4ffdda60e6ccaa881dfdc1e01194110d803253935823dfcfed6422662ab
+exit 0  2026-12-26T12:35:12.299+08:00
+
+2026-12-26T12:35:12.300+08:00  python scripts/audit_structure.py
+{
+  "required": 54,
+  "records": 72,
+  "rules": 24,
+  "storyboard": [
+    2400,
+    1260
+  ]
+}
+exit 0  2026-12-26T12:35:12.486+08:00
+
+2026-12-26T12:35:12.486+08:00  npm run test:unit
+> isobar-grid-quarterly@1.0.0 test:unit
+> node --test tests/unit.test.mjs
+
+✔ 12 quarters, six regions, CSV/JSON and shuffled order agree (2.2998ms)
+✔ broken column, header, blank, non-finite and unknown source rejected (1.4179ms)
+✔ missing period, duplicate, bad types, extra keys and invalid quantities rejected (1.0321ms)
+✔ units and weighted totals (0.0977ms)
+✔ two real position exchanges and stable ties (0.1601ms)
+✔ two projection horizons and widening scenario interval (0.0972ms)
+✔ year-on-year bridge closes (0.0751ms)
+✔ cut boundaries and integer clock (0.2299ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 108.7033
+exit 0  2026-12-26T12:35:13.084+08:00
+
+2026-12-26T12:35:13.085+08:00  npm run test:e2e
+> isobar-grid-quarterly@1.0.0 test:e2e
+> node tests/browser.mjs
+
+interaction.json {"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":6},"advanced":5,"paused":9,"dragged":449,"speeds":[[0.5,15],[1,30],[2,60]],"sourcePairs":5,"mutation":{"original":"562.7000","modified":"563.7000","events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":12}},"export":[1920,1080]}
+exit 0  2026-12-26T12:35:19.142+08:00
+
+2026-12-26T12:35:19.143+08:00  npm run test:offline
+> isobar-grid-quarterly@1.0.0 test:offline
+> node tests/browser.mjs --offline
+
+offline.json {"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":6},"advanced":3,"paused":21,"dragged":449,"speeds":[[0.5,15],[1,30],[2,60]],"sourcePairs":5,"export":[1920,1080]}
+exit 0  2026-12-26T12:35:23.644+08:00
+
+2026-12-26T12:35:23.644+08:00  node scripts/capture_keyframes.mjs
+{"frames":[{"frame":0,"scene":0,"chapter":"Overview","file":"keyframes/F000.png","sha256":"a232a1698aa485943f2fc98dc3010652f496de4384804b13ec0e625bf40078dc"},{"frame":180,"scene":1,"chapter":"Regions","file":"keyframes/F180.png","sha256":"df4616440692b482db0ad7bc9f640559ee0e32544605f57199de938dc9047dc9"},{"frame":360,"scene":2,"chapter":"Outlook","file":"keyframes/F360.png","sha256":"789d7b03e01628599901f124ccbcb0479b851f6b5265aaa5c272bf007d8d062a"},{"frame":540,"scene":3,"chapter":"Emissions","file":"keyframes/F540.png","sha256":"c98651eb9feaf34ca8bdae9cf4db99bd3d1835e5548f815ceb715df7b8040f93"},{"frame":780,"scene":4,"chapter":"Summary","file":"keyframes/F780.png","sha256":"2a9c2c1425810e99cd66aef0de5eb96498696ecea73c09c8f20aa7b0632589eb"}],"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":3}}
+exit 0  2026-12-26T12:35:26.982+08:00
+
+2026-12-26T12:35:26.983+08:00  node scripts/render_video.mjs
+2026-12-26T12:35:28.5424767+08:00 check=0 freeBytes=34556190720 usedVRAM_MiB=8651
+WebCodecs {"codec":"avc1.64002A","width":1920,"height":1080,"framerate":60,"bitrate":28000000,"avc":{"format":"annexb"},"latencyMode":"quality","hardwareAcceleration":"prefer-software"}
+ffmpeg -hide_banner -loglevel error -nostdin -n -fflags +genpts -f h264 -r 60 -i pipe:0 -map_metadata -1 -an -c:v copy -movflags +faststart [staging MP4]
+F0 / 900
+F90 / 900
+F180 / 900
+F270 / 900
+F360 / 900
+F450 / 900
+F540 / 900
+F630 / 900
+F720 / 900
+F810 / 900
+ffmpeg exit 0
+{"file":"evidence/report.mp4","framesSent":900,"config":{"codec":"avc1.64002A","width":1920,"height":1080,"framerate":60,"bitrate":28000000,"avc":{"format":"annexb"},"latencyMode":"quality","hardwareAcceleration":"prefer-software"},"settings":["-hide_banner","-loglevel","error","-nostdin","-n","-fflags","+genpts","-f","h264","-r","60","-i","pipe:0","-map_metadata","-1","-an","-c:v","copy","-movflags","+faststart"],"sha256":"16d8ab096ddb6b7999d6b5a3fdaa35012bd2af7ceeee1ad5a41620542d2151da"}
+exit 0  2026-12-26T12:35:39.260+08:00
+
+2026-12-26T12:35:39.261+08:00  node scripts/verify_video.mjs
+ffprobe -v error -count_frames -show_streams -show_format -of json evidence/report.mp4 exit 0
+ffprobe -v error -select_streams v:0 -show_entries frame=best_effort_timestamp -of json evidence/report.mp4 exit 0
+ffmpeg -v error -xerror -i evidence/report.mp4 -f null - exit 0
+h264 1920 1080 yuvj420p 60/1 900 15.000000 PTS 900 max mean RGB error 2.1712437307051906
+exit 0  2026-12-26T12:35:44.824+08:00
+
+2026-12-26T12:35:44.825+08:00  node 04_rubric/verify_rubric.mjs
+Raster bands 1080 invalid rank frames 0 invalid carbon frames 0
+Measured 900 frames 27480 labels; overlaps 0 outside 0 min dHash distance 37 issues []
+interaction.json {"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":6},"advanced":3,"paused":23,"dragged":449,"speeds":[[0.5,15],[1,30],[2,60]],"sourcePairs":5,"mutation":{"original":"562.7000","modified":"563.7000","events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":12}},"export":[1920,1080]}
+offline.json {"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":6},"advanced":4,"paused":25,"dragged":449,"speeds":[[0.5,15],[1,30],[2,60]],"sourcePairs":5,"export":[1920,1080]}
+ffprobe -v error -count_frames -show_streams -show_format -of json evidence/report.mp4 exit 0
+ffprobe -v error -select_streams v:0 -show_entries frame=best_effort_timestamp -of json evidence/report.mp4 exit 0
+ffmpeg -v error -xerror -i evidence/report.mp4 -f null - exit 0
+h264 1920 1080 yuvj420p 60/1 900 15.000000 PTS 900 max mean RGB error 2.1712437307051906
+Maximum absolute error {"kpi":0.00004834976114409528,"rank":0.00004814814816711532,"forecast":0.000037836236487009955,"bridge":2.9103830456733704e-11}
+Rank bars 1080 invalid frames 0 carbon points 3330 invalid frames 0 max px error 1.1368683772161603e-13
+F231 all bar Y=440 rejected by V04/Q03
+F237 all bar Y=440 rejected by V04/Q03
+F267 all bar Y=440 rejected by V04/Q03
+F237 swapped region IDs rejected by V04/Q03
+F237 offset name rejected by V04/Q03
+F267 offset value rejected by V04/Q03
+F231 missing visible band rejected by V04/Q03
+F237 wrong painted color rejected by V04
+F179 inverted overview rejected by V07/Q02
+F179 interior point +0.25px rejected by Q02
+F780 inverted conclusion rejected by V07/Q02
+F179 inverted pixels rejected by V07
+V01 PASS
+V02 PASS
+V03 PASS
+V04 PASS
+V05 PASS
+V06 PASS
+V07 PASS
+V08 PASS
+Visual 8/8
+F01 PASS
+F02 PASS
+F03 PASS
+F04 PASS
+F05 PASS
+F06 PASS
+F07 PASS
+F08 PASS
+Functional 8/8
+Q01 PASS
+Q02 PASS
+Q03 PASS
+Q04 PASS
+Q05 PASS
+Q06 PASS
+Q07 PASS
+Q08 PASS
+Quantitative 8/8
+Total 24/24
+exit 0  2026-12-26T12:36:11.792+08:00
+
+2026-12-26T12:36:11.793+08:00  node scripts/verify_clean_build.mjs
+npm ci --offline --no-fund --no-audit exit 0 
+added 16 packages in 1s
+npm run build exit 0 
+> isobar-grid-quarterly@1.0.0 build
+> vite build 03_reference_solution --configLoader native
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  2.90 kB │ gzip:  1.12 kB
+dist/assets/index-CoBRdecJ.css   2.83 kB │ gzip:  1.12 kB
+dist/assets/index-Bi1UKjPG.js   29.15 kB │ gzip: 10.19 kB
+✓ built in 300ms
+npm run test:unit exit 0 
+> isobar-grid-quarterly@1.0.0 test:unit
+> node --test tests/unit.test.mjs
+
+✔ 12 quarters, six regions, CSV/JSON and shuffled order agree (2.5161ms)
+✔ broken column, header, blank, non-finite and unknown source rejected (1.1107ms)
+✔ missing period, duplicate, bad types, extra keys and invalid quantities rejected (1.4101ms)
+✔ units and weighted totals (0.1433ms)
+✔ two real position exchanges and stable ties (0.2121ms)
+✔ two projection horizons and widening scenario interval (0.0968ms)
+✔ year-on-year bridge closes (0.1206ms)
+✔ cut boundaries and integer clock (0.271ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 110.4728
+npm run test:e2e exit 0 
+> isobar-grid-quarterly@1.0.0 test:e2e
+> node tests/browser.mjs
+
+interaction.json {"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":6},"advanced":3,"paused":22,"dragged":449,"speeds":[[0.5,15],[1,30],[2,60]],"sourcePairs":5,"mutation":{"original":"562.7000","modified":"563.7000","events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":12}},"export":[1920,1080]}
+npm run test:offline exit 0 
+> isobar-grid-quarterly@1.0.0 test:offline
+> node tests/browser.mjs --offline
+
+offline.json {"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":6},"advanced":3,"paused":23,"dragged":449,"speeds":[[0.5,15],[1,30],[2,60]],"sourcePairs":5,"export":[1920,1080]}
+node scripts/capture_keyframes.mjs exit 0 
+{"frames":[{"frame":0,"scene":0,"chapter":"Overview","file":"keyframes/F000.png","sha256":"a232a1698aa485943f2fc98dc3010652f496de4384804b13ec0e625bf40078dc"},{"frame":180,"scene":1,"chapter":"Regions","file":"keyframes/F180.png","sha256":"df4616440692b482db0ad7bc9f640559ee0e32544605f57199de938dc9047dc9"},{"frame":360,"scene":2,"chapter":"Outlook","file":"keyframes/F360.png","sha256":"789d7b03e01628599901f124ccbcb0479b851f6b5265aaa5c272bf007d8d062a"},{"frame":540,"scene":3,"chapter":"Emissions","file":"keyframes/F540.png","sha256":"c98651eb9feaf34ca8bdae9cf4db99bd3d1835e5548f815ceb715df7b8040f93"},{"frame":780,"scene":4,"chapter":"Summary","file":"keyframes/F780.png","sha256":"2a9c2c1425810e99cd66aef0de5eb96498696ecea73c09c8f20aa7b0632589eb"}],"events":{"consoleErrors":0,"pageErrors":0,"failed":0,"external":0,"requests":3}}
+Fresh dependency tree; identical built HTML and 5 screenshots
+exit 0  2026-12-26T12:36:28.752+08:00
+
+2026-12-26T12:36:28.753+08:00  node scripts/audit_provenance.mjs
+Source statements 11 direct tools 3 generated media 7
+exit 0  2026-12-26T12:36:28.840+08:00
+
+2026-12-26T12:36:28.841+08:00  node scripts/audit_uniqueness.mjs
+One brief, one topic, one application, one film. Distinct local source digests: 13
+exit 0  2026-12-26T12:36:28.932+08:00
+
+2026-12-26T12:36:28.933+08:00  node scripts/audit_hygiene.mjs --check-only
+Checked 74 text files, 7 media files, 0 tracked; findings 0
+exit 0  2026-12-26T12:36:29.456+08:00

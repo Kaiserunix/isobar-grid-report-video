@@ -1,0 +1,28 @@
+{
+  "scope": "Current package only",
+  "order": 12343,
+  "topic": "03332",
+  "cuts": [
+    0,
+    180,
+    360,
+    540,
+    780,
+    900
+  ],
+  "fingerprints": {
+    "01_prompt/TASK_PROMPT.md": "fedffc48ed4226eb385b3d4960d3a0d783e4d819a29498353b4ebef5483ceb0a",
+    "02_inputs/brand_palette_spec.json": "e6ce2b772b3d72df3eb4905eff61b575fd0145f3103d3560bccdc28adc01888a",
+    "02_inputs/data_dictionary.md": "114e55f19d0638341f663e3156814e9dccbb08f19075092608a29792a4e87d7e",
+    "02_inputs/quarterly_grid_metrics.csv": "c1b16338175dd9d789d47ae9f80378d104ea59a3166a0ff08c68e4b014156c00",
+    "02_inputs/quarterly_grid_metrics.json": "f7d17563d665e38220b7488c56fee931999971990ba9953f351295b796286cfb",
+    "02_inputs/storyboard_reference.png": "ee63d4ffdda60e6ccaa881dfdc1e01194110d803253935823dfcfed6422662ab",
+    "03_reference_solution/src/data.js": "c615f666dd786eaa651a4ddabe9005fe6bac349cf9eb4d9bb8975e4f99eabf0e",
+    "03_reference_solution/src/graphics.js": "0810b86781cd8cc1ca55873d1514e2b91aa4b225b0fe5c97218ee3b7bbda34de",
+    "03_reference_solution/src/main.js": "59e219949855ed1b9a01e6f640d4fa326fb6c19bcb4e6138eae6bfa2e8fc0b99",
+    "03_reference_solution/src/scenes.js": "0a459c1521dd4a3e6b2b33dcbd76153a083a5608d74ca07749a12b023f237634",
+    "03_reference_solution/src/styles.css": "966073b21be012590c371c8381f94c737cd20b5b966c8287a29a35c75589019b",
+    "03_reference_solution/src/timeline.js": "7a5c1792e5dc23fa96256876cf112b71ff92fe47b52a391e89a38f4b52e844c0",
+    "scripts/generate_data.mjs": "4d9622218dc08f0512be3c89cbb902de000dbb1bc2214ab046109d620334a797"
+  }
+}

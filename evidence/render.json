@@ -1,0 +1,39 @@
+{
+  "file": "evidence/report.mp4",
+  "framesSent": 900,
+  "config": {
+    "codec": "avc1.64002A",
+    "width": 1920,
+    "height": 1080,
+    "framerate": 60,
+    "bitrate": 28000000,
+    "avc": {
+      "format": "annexb"
+    },
+    "latencyMode": "quality",
+    "hardwareAcceleration": "prefer-software"
+  },
+  "settings": [
+    "-hide_banner",
+    "-loglevel",
+    "error",
+    "-nostdin",
+    "-n",
+    "-fflags",
+    "+genpts",
+    "-f",
+    "h264",
+    "-r",
+    "60",
+    "-i",
+    "pipe:0",
+    "-map_metadata",
+    "-1",
+    "-an",
+    "-c:v",
+    "copy",
+    "-movflags",
+    "+faststart"
+  ],
+  "sha256": "16d8ab096ddb6b7999d6b5a3fdaa35012bd2af7ceeee1ad5a41620542d2151da"
+}

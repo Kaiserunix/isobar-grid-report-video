@@ -1,0 +1,42 @@
+{
+  "required": [
+    "合成",
+    "原创",
+    "AI 模型训练",
+    "内部评测",
+    "改写加工",
+    "权利人",
+    "不随题包分发",
+    "scripts/generate_data.mjs",
+    "scripts/create_storyboard.mjs",
+    "03_reference_solution",
+    "04_rubric"
+  ],
+  "tools": [
+    {
+      "name": "playwright-core",
+      "version": "1.66.1",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "pngjs",
+      "version": "5.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "vite",
+      "version": "7.3.8",
+      "license": "MIT"
+    }
+  ],
+  "assets": [
+    "02_inputs/storyboard_reference.png",
+    "evidence/keyframes/F000.png",
+    "evidence/keyframes/F180.png",
+    "evidence/keyframes/F360.png",
+    "evidence/keyframes/F540.png",
+    "evidence/keyframes/F780.png",
+    "evidence/report.mp4"
+  ],
+  "scope": "Documentation and local asset inventory only. Rights confirmation remains with the rights holder."
+}

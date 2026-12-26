@@ -1,0 +1,578 @@
+[
+  {
+    "quarter": "2023-Q1",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 79600,
+    "renewable_mwh": 27860,
+    "emissions_tco2e": 31521.6
+  },
+  {
+    "quarter": "2023-Q1",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 84500,
+    "renewable_mwh": 33800,
+    "emissions_tco2e": 30420
+  },
+  {
+    "quarter": "2023-Q1",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 63500,
+    "renewable_mwh": 29210,
+    "emissions_tco2e": 20002.5
+  },
+  {
+    "quarter": "2023-Q1",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 78700,
+    "renewable_mwh": 22036,
+    "emissions_tco2e": 34942.8
+  },
+  {
+    "quarter": "2023-Q1",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 52900,
+    "renewable_mwh": 16928,
+    "emissions_tco2e": 20366.5
+  },
+  {
+    "quarter": "2023-Q1",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 46500,
+    "renewable_mwh": 17670,
+    "emissions_tco2e": 16647
+  },
+  {
+    "quarter": "2023-Q2",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 82500,
+    "renewable_mwh": 33000,
+    "emissions_tco2e": 30607.5
+  },
+  {
+    "quarter": "2023-Q2",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 86000,
+    "renewable_mwh": 37840,
+    "emissions_tco2e": 29154
+  },
+  {
+    "quarter": "2023-Q2",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 68400,
+    "renewable_mwh": 34884,
+    "emissions_tco2e": 20041.2
+  },
+  {
+    "quarter": "2023-Q2",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 80200,
+    "renewable_mwh": 24862,
+    "emissions_tco2e": 34405.8
+  },
+  {
+    "quarter": "2023-Q2",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 53600,
+    "renewable_mwh": 19296,
+    "emissions_tco2e": 19724.8
+  },
+  {
+    "quarter": "2023-Q2",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 48300,
+    "renewable_mwh": 19803,
+    "emissions_tco2e": 16760.1
+  },
+  {
+    "quarter": "2023-Q3",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 84600,
+    "renewable_mwh": 35532,
+    "emissions_tco2e": 30371.4
+  },
+  {
+    "quarter": "2023-Q3",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 88100,
+    "renewable_mwh": 39645,
+    "emissions_tco2e": 29161.1
+  },
+  {
+    "quarter": "2023-Q3",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 70200,
+    "renewable_mwh": 37206,
+    "emissions_tco2e": 19936.8
+  },
+  {
+    "quarter": "2023-Q3",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 81500,
+    "renewable_mwh": 25265,
+    "emissions_tco2e": 34800.5
+  },
+  {
+    "quarter": "2023-Q3",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 56000,
+    "renewable_mwh": 20720,
+    "emissions_tco2e": 20384
+  },
+  {
+    "quarter": "2023-Q3",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 49100,
+    "renewable_mwh": 20131,
+    "emissions_tco2e": 17135.9
+  },
+  {
+    "quarter": "2023-Q4",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 85000,
+    "renewable_mwh": 37400,
+    "emissions_tco2e": 29325
+  },
+  {
+    "quarter": "2023-Q4",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 91200,
+    "renewable_mwh": 41952,
+    "emissions_tco2e": 29275.2
+  },
+  {
+    "quarter": "2023-Q4",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 73700,
+    "renewable_mwh": 40535,
+    "emissions_tco2e": 20120.1
+  },
+  {
+    "quarter": "2023-Q4",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 83200,
+    "renewable_mwh": 25792,
+    "emissions_tco2e": 35193.6
+  },
+  {
+    "quarter": "2023-Q4",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 58700,
+    "renewable_mwh": 22306,
+    "emissions_tco2e": 21014.6
+  },
+  {
+    "quarter": "2023-Q4",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 50000,
+    "renewable_mwh": 20500,
+    "emissions_tco2e": 17450
+  },
+  {
+    "quarter": "2024-Q1",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 86600,
+    "renewable_mwh": 40702,
+    "emissions_tco2e": 28404.8
+  },
+  {
+    "quarter": "2024-Q1",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 92800,
+    "renewable_mwh": 44544,
+    "emissions_tco2e": 28582.4
+  },
+  {
+    "quarter": "2024-Q1",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 75500,
+    "renewable_mwh": 43790,
+    "emissions_tco2e": 19554.5
+  },
+  {
+    "quarter": "2024-Q1",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 85700,
+    "renewable_mwh": 27424,
+    "emissions_tco2e": 35651.2
+  },
+  {
+    "quarter": "2024-Q1",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 59900,
+    "renewable_mwh": 23960,
+    "emissions_tco2e": 20905.1
+  },
+  {
+    "quarter": "2024-Q1",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 52700,
+    "renewable_mwh": 22134,
+    "emissions_tco2e": 18234.2
+  },
+  {
+    "quarter": "2024-Q2",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 88900,
+    "renewable_mwh": 46228,
+    "emissions_tco2e": 26936.7
+  },
+  {
+    "quarter": "2024-Q2",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 95100,
+    "renewable_mwh": 49452,
+    "emissions_tco2e": 27293.7
+  },
+  {
+    "quarter": "2024-Q2",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 77800,
+    "renewable_mwh": 49014,
+    "emissions_tco2e": 18438.6
+  },
+  {
+    "quarter": "2024-Q2",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 86500,
+    "renewable_mwh": 30275,
+    "emissions_tco2e": 34686.5
+  },
+  {
+    "quarter": "2024-Q2",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 61200,
+    "renewable_mwh": 26928,
+    "emissions_tco2e": 20318.4
+  },
+  {
+    "quarter": "2024-Q2",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 55700,
+    "renewable_mwh": 25065,
+    "emissions_tco2e": 18659.5
+  },
+  {
+    "quarter": "2024-Q3",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 90500,
+    "renewable_mwh": 48870,
+    "emissions_tco2e": 26335.5
+  },
+  {
+    "quarter": "2024-Q3",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 97300,
+    "renewable_mwh": 51569,
+    "emissions_tco2e": 27146.7
+  },
+  {
+    "quarter": "2024-Q3",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 80000,
+    "renewable_mwh": 52000,
+    "emissions_tco2e": 18240
+  },
+  {
+    "quarter": "2024-Q3",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 87000,
+    "renewable_mwh": 30450,
+    "emissions_tco2e": 34713
+  },
+  {
+    "quarter": "2024-Q3",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 63700,
+    "renewable_mwh": 28665,
+    "emissions_tco2e": 20893.6
+  },
+  {
+    "quarter": "2024-Q3",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 60300,
+    "renewable_mwh": 27135,
+    "emissions_tco2e": 20321.1
+  },
+  {
+    "quarter": "2024-Q4",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 94000,
+    "renewable_mwh": 52640,
+    "emissions_tco2e": 26038
+  },
+  {
+    "quarter": "2024-Q4",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 99500,
+    "renewable_mwh": 53730,
+    "emissions_tco2e": 26765.5
+  },
+  {
+    "quarter": "2024-Q4",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 81900,
+    "renewable_mwh": 54873,
+    "emissions_tco2e": 17772.3
+  },
+  {
+    "quarter": "2024-Q4",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 89100,
+    "renewable_mwh": 31185,
+    "emissions_tco2e": 35194.5
+  },
+  {
+    "quarter": "2024-Q4",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 65600,
+    "renewable_mwh": 30176,
+    "emissions_tco2e": 21123.2
+  },
+  {
+    "quarter": "2024-Q4",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 62300,
+    "renewable_mwh": 28035,
+    "emissions_tco2e": 20995.1
+  },
+  {
+    "quarter": "2025-Q1",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 98200,
+    "renewable_mwh": 57938,
+    "emissions_tco2e": 25532
+  },
+  {
+    "quarter": "2025-Q1",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 101300,
+    "renewable_mwh": 56728,
+    "emissions_tco2e": 25932.8
+  },
+  {
+    "quarter": "2025-Q1",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 84200,
+    "renewable_mwh": 58940,
+    "emissions_tco2e": 17092.6
+  },
+  {
+    "quarter": "2025-Q1",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 89800,
+    "renewable_mwh": 32328,
+    "emissions_tco2e": 34842.4
+  },
+  {
+    "quarter": "2025-Q1",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 68100,
+    "renewable_mwh": 32688,
+    "emissions_tco2e": 21315.3
+  },
+  {
+    "quarter": "2025-Q1",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 65500,
+    "renewable_mwh": 30130,
+    "emissions_tco2e": 21877
+  },
+  {
+    "quarter": "2025-Q2",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 102500,
+    "renewable_mwh": 65600,
+    "emissions_tco2e": 24087.5
+  },
+  {
+    "quarter": "2025-Q2",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 100800,
+    "renewable_mwh": 60480,
+    "emissions_tco2e": 23688
+  },
+  {
+    "quarter": "2025-Q2",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 90600,
+    "renewable_mwh": 67950,
+    "emissions_tco2e": 16398.6
+  },
+  {
+    "quarter": "2025-Q2",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 90100,
+    "renewable_mwh": 35139,
+    "emissions_tco2e": 33607.3
+  },
+  {
+    "quarter": "2025-Q2",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 69900,
+    "renewable_mwh": 36348,
+    "emissions_tco2e": 20690.4
+  },
+  {
+    "quarter": "2025-Q2",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 68300,
+    "renewable_mwh": 33467,
+    "emissions_tco2e": 22060.9
+  },
+  {
+    "quarter": "2025-Q3",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 107000,
+    "renewable_mwh": 70620,
+    "emissions_tco2e": 23861
+  },
+  {
+    "quarter": "2025-Q3",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 102400,
+    "renewable_mwh": 62464,
+    "emissions_tco2e": 23244.8
+  },
+  {
+    "quarter": "2025-Q3",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 97000,
+    "renewable_mwh": 74690,
+    "emissions_tco2e": 16684
+  },
+  {
+    "quarter": "2025-Q3",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 91800,
+    "renewable_mwh": 35802,
+    "emissions_tco2e": 34057.8
+  },
+  {
+    "quarter": "2025-Q3",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 71500,
+    "renewable_mwh": 37895,
+    "emissions_tco2e": 20878
+  },
+  {
+    "quarter": "2025-Q3",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 74700,
+    "renewable_mwh": 36603,
+    "emissions_tco2e": 24277.5
+  },
+  {
+    "quarter": "2025-Q4",
+    "region_id": "A",
+    "region_name": "North Arc",
+    "generation_mwh": 111000,
+    "renewable_mwh": 75480,
+    "emissions_tco2e": 23199
+  },
+  {
+    "quarter": "2025-Q4",
+    "region_id": "B",
+    "region_name": "Pacific Rim",
+    "generation_mwh": 104500,
+    "renewable_mwh": 64790,
+    "emissions_tco2e": 22676.5
+  },
+  {
+    "quarter": "2025-Q4",
+    "region_id": "C",
+    "region_name": "Solar Belt",
+    "generation_mwh": 101300,
+    "renewable_mwh": 80027,
+    "emissions_tco2e": 16309.3
+  },
+  {
+    "quarter": "2025-Q4",
+    "region_id": "D",
+    "region_name": "East Delta",
+    "generation_mwh": 93600,
+    "renewable_mwh": 36504,
+    "emissions_tco2e": 34351.2
+  },
+  {
+    "quarter": "2025-Q4",
+    "region_id": "E",
+    "region_name": "West Basin",
+    "generation_mwh": 73200,
+    "renewable_mwh": 39528,
+    "emissions_tco2e": 20935.2
+  },
+  {
+    "quarter": "2025-Q4",
+    "region_id": "F",
+    "region_name": "South Cape",
+    "generation_mwh": 79100,
+    "renewable_mwh": 38759,
+    "emissions_tco2e": 25707.5
+  }
+]

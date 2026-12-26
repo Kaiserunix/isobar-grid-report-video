@@ -1,0 +1,127 @@
+{
+  "rulesHash": "f6763059edf61bf2102cedda136759ec56a056b0a914b7272ca34e55cc3cdab0",
+  "passed": 24,
+  "total": 24,
+  "results": [
+    {
+      "id": "V01",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V02",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V03",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V04",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V05",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V06",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V07",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "V08",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "F01",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F02",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F03",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F04",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F05",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F06",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F07",
+      "verdict": "PASS",
+      "evidence": "interaction.json"
+    },
+    {
+      "id": "F08",
+      "verdict": "PASS",
+      "evidence": "offline.json"
+    },
+    {
+      "id": "Q01",
+      "verdict": "PASS",
+      "evidence": "quantitative.json"
+    },
+    {
+      "id": "Q02",
+      "verdict": "PASS",
+      "evidence": "quantitative.json"
+    },
+    {
+      "id": "Q03",
+      "verdict": "PASS",
+      "evidence": "quantitative.json"
+    },
+    {
+      "id": "Q04",
+      "verdict": "PASS",
+      "evidence": "quantitative.json"
+    },
+    {
+      "id": "Q05",
+      "verdict": "PASS",
+      "evidence": "quantitative.json"
+    },
+    {
+      "id": "Q06",
+      "verdict": "PASS",
+      "evidence": "quantitative.json"
+    },
+    {
+      "id": "Q07",
+      "verdict": "PASS",
+      "evidence": "visual.json"
+    },
+    {
+      "id": "Q08",
+      "verdict": "PASS",
+      "evidence": "ffprobe.json, video_checks.json"
+    }
+  ]
+}
